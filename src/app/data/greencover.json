@@ -1,0 +1,52 @@
+[
+  {
+    "city": "Delhi",
+    "state": "Delhi",
+    "forest_cover_percent": 13.18
+  },
+  {
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "forest_cover_percent": 16.50
+  },
+  {
+    "city": "Pune",
+    "state": "Maharashtra",
+    "forest_cover_percent": 16.50
+  },
+  {
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "forest_cover_percent": 20.11
+  },
+  {
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "forest_cover_percent": 20.27
+  },
+  {
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "forest_cover_percent": 18.36
+  },
+  {
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "forest_cover_percent": 7.57
+  },
+  {
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "forest_cover_percent": 19.04
+  },
+  {
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "forest_cover_percent": 4.86
+  },
+  {
+    "city": "Lucknow",
+    "state": "Uttar Pradesh",
+    "forest_cover_percent": 6.15
+  }
+]
